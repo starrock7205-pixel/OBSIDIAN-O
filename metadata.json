@@ -1,0 +1,8 @@
+{
+  "name": "OBSIDIAN-0",
+  "description": "Offline-first AI Red-Teaming & MCP Server Security Auditing Suite with multilingual code-switched evaluation benchmarks and executive dossier reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
